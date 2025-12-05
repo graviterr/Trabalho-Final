@@ -1,0 +1,280 @@
+header{
+    width: 1440px;
+    height: 292px;
+    margin-top: 30px;
+}
+h1{
+    margin-top: 75px;
+    font-family: 'Gravitas One';
+    font-size: 56px;
+    color: #6E0080;
+    text-align: center;
+}
+.topo{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.cadastro{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
+    width: 610px;
+    height: 65vh;
+
+}
+.cadastro{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    width: 610px;
+    height: 65vh;
+
+}
+.cadastrofont{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 15px;
+}
+.logincenter{
+
+    width: 720px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.logincenter2{
+
+    width: 720px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center;
+}
+h3{
+    font-family: 'Gravitas One';
+    font-size: 30px;
+    color: #D8D8D8;
+    margin-left: 6px;
+}
+.search{
+    display: flex;
+    align-items: center;
+    margin-top: 17px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #D8D8D8;
+    padding: 0 15px;
+    height: 50px;
+}
+.searchpink{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 17px;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #FF83FD;
+    padding: 0 15px;
+    height: 56px;
+    width: 599px;
+    margin: 0 auto;
+}
+.submit{
+    background-color: #FF83FD;
+    text-align: center;
+    width: 719px;
+    margin-bottom: 20px;
+}
+.search2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 17px;
+    background-color: #FEF270;
+    width: 65px;
+    height: 62px;
+}
+.search3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 17px;
+    background-color: #FEF270;
+    width: 65px;
+    height: 62px;
+}
+.s{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background-color: #4640FF;
+    width: 220px;
+    margin-left: 180px;
+    margin-top: 66px;
+}
+h2{
+    font-family: 'Gravitas One';
+    font-size: 25px;
+}
+#catalogo{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+}
+#banner{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FF83FD;
+    width: 205px;
+    height: 57px;
+    margin-top: 17px;
+    margin-left: 40px;
+    border-radius: 15px;
+}
+.cart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #4640FF;
+    width: 62px;
+    margin-top: 17px;
+    margin-left: 30px;
+    border-radius: 15px;
+    height: 57px;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FF83FD;
+    width: 60px;
+    margin-top: 17px;
+    margin-left: 30px;
+    border-radius: 15px;
+    height: 57px;
+}
+.estrela{
+    margin-top: 17px;
+    margin-left: 25px;
+    margin-right: 300px;
+}
+.estrela2{
+    margin-top: 17px;
+    text-align: center;
+}
+.entr{
+    margin-left: 20px;
+    font-family: 'Gravitas One';
+    font-size: 35px;
+}
+.rtrn{
+    margin-top: 90px;
+    margin-left: 160px;
+    margin-right: 1220px;
+    font-size: 25px;
+}
+.whats{
+    margin-left: 1710px;
+}
+#eye{
+    margin-left: 475px;
+}
+.forgt{
+    font-size: 14px;
+    margin-top: 5px;
+    width: 420px;
+    text-align: left;
+}
+.pink{
+    font-size: 25px;
+    color: #FF83FD;
+}
+.h3g{
+    font-size: 25px;
+    color: #D8D8D8;
+}
+big{
+    font-family: 'Gravitas One';
+}
+.forgt{
+    font-size: 23px;
+}
+.lista{
+    display: flex;
+    width: 100%;
+}
+.comprs{
+    color: #620071;
+    font-size: 80px;
+    font-family: 'Gravitas One';
+    margin-top: 40px;
+}
+aside{
+    width: 30%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.icons{
+    display: flex;
+    margin-bottom: 20px;
+}
+.formasfont{
+    text-align: center;
+    font-family: 'Gravitas One';
+}
+.blank{
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+    height: 75%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 30px;
+}
+.vaziafont{
+    font-family: 'Gravitas One';
+    margin-top: 100px;
+    font-size: 60px;
+    color: #A4A4A4;
+    display: flex;
+}
+.mais{
+    font-size: 150px;
+    color: #A4A4A4;
+    display: flex;
+    margin: 0;
+}
+.rosa{
+    background-color: #FF83FD;
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+main{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
